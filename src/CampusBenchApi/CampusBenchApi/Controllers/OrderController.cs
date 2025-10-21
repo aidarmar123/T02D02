@@ -44,19 +44,21 @@ namespace CampusBenchApi.Controllers
 
         // PUT: api/Order/5
         // To protect from overposting attacks, see https://go.microsoft.com/fwlink/?linkid=2123754
-        [HttpPut("{id}")]
-        public async Task<IActionResult> PutOrder(int id, Order order)
-        {
+        
+        // [HttpPut("{id}")]
+        // public async Task<IActionResult> PutOrder(int id, Order order)
+        // {
            
-        }
+        // }
 
         // POST: api/Order
         // To protect from overposting attacks, see https://go.microsoft.com/fwlink/?linkid=2123754
-        [HttpPost]
-        public async Task<ActionResult<Order>> PostOrder(Order order)
-        {
+        
+        // [HttpPost]
+        // public async Task<ActionResult<Order>> PostOrder(Order order)
+        // {
            
-        }
+        // }
 
         // DELETE: api/Order/5
         [HttpDelete("{id}")]
@@ -80,3 +82,4 @@ namespace CampusBenchApi.Controllers
         }
     }
 }
+
